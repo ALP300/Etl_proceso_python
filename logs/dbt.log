@@ -1,0 +1,27 @@
+[0m20:18:11.341953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910E2D9820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910C0F5400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910EAD3FB0>]}
+
+
+============================== 20:18:11.346960 | 56734684-1d98-4773-af1b-8b38ae482409 ==============================
+[0m20:18:11.346960 [info ] [MainThread]: Running with dbt=1.10.13
+[0m20:18:11.347954 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\aitor\\.dbt', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt init pedidos_etl --skip-profile-setup', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'empty': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m20:18:11.372228 [debug] [MainThread]: Starter project path: C:\Users\aitor\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m20:18:11.383842 [info ] [MainThread]: 
+Your new dbt project "pedidos_etl" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:18:11.385842 [debug] [MainThread]: Command `dbt init` succeeded at 20:18:11.385842 after 0.20 seconds
+[0m20:18:11.386438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910EEEEA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910EF11DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002910DEDB3E0>]}
+[0m20:18:11.386438 [debug] [MainThread]: Flushing usage events
+[0m20:18:12.020161 [debug] [MainThread]: An error was encountered while trying to flush usage events
